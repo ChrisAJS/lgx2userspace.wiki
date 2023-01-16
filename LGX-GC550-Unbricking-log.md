@@ -45,3 +45,8 @@ The project contains a utility called `usbsneef` which is used to capture the bo
 1. When the official software is not capturing video, does the device stop sending it frames?
 2. How does the official software always get 'perfect frames'? (i.e. frames that start with the 0x00FFFFC0 frame marker)
 3. Does the LGX2 also have a tear down process? (Assuming the LGX does)
+
+# Observations
+The LGX's red LED is only partially illuminated when it is plugged in. This is a difference to an LGX that has been used with the `lgx2userspace` program.
+
+
